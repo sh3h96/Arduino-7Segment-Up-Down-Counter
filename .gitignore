@@ -1,0 +1,17 @@
+## Arduino gitignore
+# Compiled files
+applet/
+*.o
+*.elf
+*.hex
+
+# Backup folders
+Project Backups/
+
+# Proteus temporary files
+*.pdsbak
+*.pdsprj.*.workspace
+
+# IDE folders
+.vscode/
+.idea/
